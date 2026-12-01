@@ -1,0 +1,6 @@
+{
+  "name": "Meet Abu Bakar - Public iOS Video Downloader",
+  "description": "Install Meet Abu Bakar Saver on your iPhone to download Full HD videos without watermarks from YouTube, Instagram, TikTok, Facebook, and X directly from the iOS Share Sheet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
